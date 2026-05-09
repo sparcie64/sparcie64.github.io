@@ -5,7 +5,7 @@ baseurl: "/"
 
 # for atom feed
 author:
-  name: SPARCie aka Jeroen
+  name: SPARCie aka Amy
   email: no@spam.sus
 
 plugins:
